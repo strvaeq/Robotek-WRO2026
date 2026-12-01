@@ -1,0 +1,63 @@
+"""Base class of the Open strategy.
+
+A strategy is plain Python without ROS: it receives the sensor data and returns (speed, steering) every tick. That
+way the same class runs in the simulator, in the fast lab and in the automatic tests.
+
+A strategy only needs to write ``update``. This class handles repeated LiDAR scans and waiting for Start.
+"""
+
+
+class StrategyBase:
+    # What the rest of the system reads (telemetry, the lab's report, LEDs).
+    label = 'WAIT_START'
+    turns = 0
+    done = False
+    stop_label = None
+
+    # In the lab the first scan is Start. In Gazebo the round recorder publishes /start and drive.py turns this off.
+    auto_start = True
+
+    def __init__(self):
+        self.scan = None            # the latest scan (each time stamp once)
+        self.new_scan = False       # True for the first tick after a scan arrived
+        self.gyro = 0.0             # the latest gyroscope reading, rad/s (z), bias included
+        self.camera = 0             # +1 blue lines (counter-clockwise), -1 orange (clockwise), 0 unknown
+        self.started = False
+        self.yaw = 0.0              # YOUR heading estimate (rad): set it from step 2 on (telemetry reads it)
+        self._stamp = None
+        self._seen_first = False
+
+    # ------------------------------------------------------------------ hooks (called by drive.py and the lab)
+    def request_start(self):
+        self.started = True
+
+    def on_scan(self, scan):
+        """A LiDAR scan. Returns True for the very first one (the lab uses it as Start)."""
+        stamp = (scan.header.stamp.sec, scan.header.stamp.nanosec)
+        if stamp != self._stamp:             # the same scan can arrive more than once: use each time stamp once
+            self._stamp = stamp
+            self.scan, self.new_scan = scan, True
+        first = not self._seen_first
+        self._seen_first = True
+        if first and self.auto_start:
+            self.request_start()
+        return first
+
+    def on_imu(self, now, gyro_z):
+        self.gyro = gyro_z
+
+    def on_camera(self, direction):
+        self.camera = direction
+
+    def control(self, dt, camera_age=0.0):
+        """One control tick. Returns (speed command in m/s, steering angle in rad)."""
+        if camera_age > 0.5:
+            self.camera = 0                  # an old vote is no vote
+        speed, steer = self.update(dt)
+        self.new_scan = False
+        return speed, steer
+
+    # ---------------------------------------------------------------------------------- what you write
+    def update(self, dt):
+        """Decide (speed, steer) for this tick from ``self.scan``, ``self.gyro`` and ``self.camera``."""
+        raise NotImplementedError('write update(self, dt) in your Strategy')

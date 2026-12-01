@@ -1,0 +1,21 @@
+# Full Obstacle round on our car: start in the parking space, three laps, partial park and the final timed moves.
+# Run it with: bash tools/obstacle-round.sh
+strategy:
+  ros__parameters:
+    camera_hfov: 1.78
+    camera_pitch: 0.14
+    camera_yaw: 0.054
+    red_hsv: "170,6,90,80"
+    green_hsv: "40,85,70,60"
+    steer_limit: 0.3054
+    parking: true
+    park_mode: 1.0
+    park_margin: 0.03
+    park_fixed_roll: 0.13
+    park_fixed_roll_arc: 0.04
+    park_fixed_ahead: 0.2
+    park_lot_end: 0.31
+    park_lot_length: 0.3675
+    park_fixed_partial: 1.0
+    park_pulse_speed: 0.1        # below motor_min_rps 2 (0.25 m/s), which sets the real speed
+    park_finish_steps: "C+0.20 R-0.40 L-0.50 R+0.05 L-0.15 R+0.1 L-0.1"   # parallel

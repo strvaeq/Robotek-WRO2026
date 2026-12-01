@@ -1,0 +1,9 @@
+# The code of src/ and tools/ is kept byte for byte as on the car: git never converts its line endings.
+# (The documentation scripts in tools/ follow the same rule.)
+src/** -text
+tools/** -text
+
+# Elsewhere:
+*.py text eol=lf
+*.yaml text eol=lf
+*.rules text eol=lf

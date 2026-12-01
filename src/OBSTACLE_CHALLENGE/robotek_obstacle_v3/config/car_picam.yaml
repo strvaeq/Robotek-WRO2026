@@ -1,0 +1,9 @@
+# Obstacle on our car with the Pi camera, 640x360 at 30 fps. Laps without parking.
+strategy:
+  ros__parameters:
+    camera_hfov: 1.78        # rad, ~102 deg: the Wide lens (rpicam lists it only as imx708)
+    camera_pitch: 0.14       # rad down, from the pillars' bases (camera 0.142 m above the floor)
+    camera_yaw: 0.054        # rad, + = looks left of the LiDAR's zero
+    red_hsv: "170,6,90,80"   # pillar H 177-1, S 107-138, V 117-132; v_min 80 leaves out the orange line (V ~50)
+    green_hsv: "40,85,70,60" # pillar H 50-59, S 97-126, V 102-122
+    steer_limit: 0.3054      # rad = 17.5 deg
