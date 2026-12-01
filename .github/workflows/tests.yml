@@ -1,0 +1,45 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    container: ros:jazzy-ros-base
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          apt-get update
+          apt-get install -y build-essential python3-pytest python3-numpy python3-opencv python3-yaml python3-serial ros-jazzy-cv-bridge ros-jazzy-tf2-ros ros-jazzy-xacro ros-jazzy-robot-state-publisher
+      - name: Build the workspace
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          colcon build
+      - name: The scripts of the car find what they need
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          source install/setup.bash
+          for f in tools/*.sh; do bash -n "$f"; done
+          test -f install/robotek_obstacle_v3/share/robotek_obstacle_v3/config/car_picam_park_round.yaml
+          test -f install/robotek_open/share/robotek_open/config/car_picam.yaml
+          ros2 pkg executables robotek_open | grep open_v5
+          ros2 pkg executables robotek_obstacle_v3 | grep drive
+          ros2 launch robotek_course car.launch.py strategy:=robotek_obstacle_v3 --show-args > /dev/null
+      - name: Unit tests
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          source install/setup.bash
+          failed=0
+          for manifest in $(find src -name package.xml | sort); do
+            package=$(dirname "$manifest")
+            if [ -d "$package/test" ]; then
+              echo "== $package"
+              (cd "$package" && python3 -m pytest -q -p no:cacheprovider test) || failed=1
+            fi
+          done
+          exit $failed
