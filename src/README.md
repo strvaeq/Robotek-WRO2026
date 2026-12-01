@@ -201,7 +201,7 @@ What each challenge measured, what we tried and what we dropped: [Open tests](OP
 | Open | We wrote five; only the fifth (**v5**) is in this code |
 | Obstacle | Our first program, a second one and the **third (v3)**, which the car uses |
 
-This code is the final version we tested on the car. It comes from our development repository (`robotek-learn`, commit `c5de794`). Afterwards we only removed references to our training course, moved each challenge into its own folder and rewrote the guides: **the logic and settings of both challenges did not change.** We also tried newer ideas, but we kept this version because it was the tested one. The surprise challenge is not included. Every change is in the [commit history](https://github.com/irdneea/Robotek-WRO2026-v12/commits/main).
+This code is the final version we tested on the car. It comes from our development repository (`robotek-learn`, commit `c5de794`). Afterwards we only removed references to our training course, moved each challenge into its own folder and rewrote the guides: **the logic and settings of both challenges did not change.** We also tried newer ideas, but we kept this version because it was the tested one. The surprise challenge is not included.
 
 <a id="limits"></a>
 
