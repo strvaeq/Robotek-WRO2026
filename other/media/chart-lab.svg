@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 154" width="760" height="154">
+<rect x="0.0" y="0.0" width="760.0" height="154.0" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">Simulation lab: valid rounds out of 200 (real_v4 car model)</text>
+<text x="20.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">50 fields, 2 directions, 2 noise seeds. Estimated by our rule judge; not rounds on the car.</text>
+<text x="200.0" y="87.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Obstacle without parking</text>
+<rect x="210.0" y="70.0" width="400.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="210.0" y="70.0" width="390.0" height="24.0" rx="4" fill="#2da44e"/>
+<text x="608.0" y="87.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">195 / 200  (123.5 s)</text>
+<text x="200.0" y="123.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Obstacle with parking</text>
+<rect x="210.0" y="106.0" width="400.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="210.0" y="106.0" width="254.0" height="24.0" rx="4" fill="#d97706"/>
+<text x="472.0" y="123.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">127 / 200  (159.5 s)</text>
+</svg>

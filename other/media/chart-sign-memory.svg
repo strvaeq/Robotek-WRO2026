@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 402" width="830" height="402">
+<rect x="0.0" y="0.0" width="830.0" height="402.0" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">Why Sami needs a memory: position first, colour later</text>
+<text x="20.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">The six signs of the real round of 12 Nov 01:22, lap 1. Seconds from Start.</text>
+<line x1="100.0" y1="74.0" x2="100.0" y2="314.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="100.0" y="330.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="middle">0 s</text>
+<line x1="265.9" y1="74.0" x2="265.9" y2="314.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="265.9" y="330.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="middle">10 s</text>
+<line x1="431.7" y1="74.0" x2="431.7" y2="314.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="431.7" y="330.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="middle">20 s</text>
+<line x1="597.6" y1="74.0" x2="597.6" y2="314.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="597.6" y="330.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="middle">30 s</text>
+<text x="88.0" y="99.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">seat 2</text>
+<line x1="252.5" y1="94.0" x2="252.5" y2="94.0" stroke="#8c959f" stroke-width="6"/>
+<line x1="252.5" y1="94.0" x2="283.8" y2="94.0" stroke="#cf222e" stroke-width="6"/>
+<circle cx="252.5" cy="94" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="252.5" cy="94" r="7" fill="#cf222e"/>
+<rect x="278.8" y="85.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="295.8" y="99.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="start">colour +0.0 s</text>
+<text x="88.0" y="139.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">seat 5</text>
+<line x1="253.5" y1="134.0" x2="253.5" y2="134.0" stroke="#8c959f" stroke-width="6"/>
+<line x1="253.5" y1="134.0" x2="352.3" y2="134.0" stroke="#2da44e" stroke-width="6"/>
+<circle cx="253.5" cy="134" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="253.5" cy="134" r="7" fill="#2da44e"/>
+<rect x="347.3" y="125.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="364.3" y="139.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="start">colour +0.0 s</text>
+<text x="88.0" y="179.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">seat 8</text>
+<line x1="293.8" y1="174.0" x2="298.7" y2="174.0" stroke="#8c959f" stroke-width="6"/>
+<line x1="298.7" y1="174.0" x2="437.1" y2="174.0" stroke="#cf222e" stroke-width="6"/>
+<circle cx="293.8" cy="174" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="298.7" cy="174" r="7" fill="#cf222e"/>
+<rect x="432.1" y="165.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="449.1" y="179.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="start">colour +0.3 s</text>
+<text x="88.0" y="219.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">seat 10</text>
+<line x1="370.7" y1="214.0" x2="457.5" y2="214.0" stroke="#8c959f" stroke-width="6"/>
+<line x1="457.5" y1="214.0" x2="558.2" y2="214.0" stroke="#2da44e" stroke-width="6"/>
+<circle cx="370.7" cy="214" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="457.5" cy="214" r="7" fill="#2da44e"/>
+<rect x="553.2" y="205.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="570.2" y="219.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="start">colour +5.2 s</text>
+<text x="88.0" y="259.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">seat 12</text>
+<line x1="447.6" y1="254.0" x2="476.1" y2="254.0" stroke="#8c959f" stroke-width="6"/>
+<line x1="476.1" y1="254.0" x2="583.4" y2="254.0" stroke="#2da44e" stroke-width="6"/>
+<circle cx="447.6" cy="254" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="476.1" cy="254" r="7" fill="#2da44e"/>
+<rect x="578.4" y="245.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="595.4" y="259.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="start">colour +1.7 s</text>
+<text x="88.0" y="299.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">seat 14</text>
+<line x1="546.5" y1="294.0" x2="548.0" y2="294.0" stroke="#8c959f" stroke-width="6"/>
+<line x1="548.0" y1="294.0" x2="640.2" y2="294.0" stroke="#2da44e" stroke-width="6"/>
+<circle cx="546.5" cy="294" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="548.0" cy="294" r="7" fill="#2da44e"/>
+<rect x="635.2" y="285.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="652.2" y="299.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="start">colour +0.1 s</text>
+<circle cx="100" cy="356" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="114.0" y="360.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start">LiDAR files the sign</text>
+<circle cx="280" cy="356" r="7" fill="#2da44e"/>
+<text x="294.0" y="360.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start">camera gives the colour</text>
+<rect x="485.0" y="347.0" width="10.0" height="18.0" rx="2" fill="#1f2328"/>
+<text x="502.0" y="360.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start">car passes it (lap 1)</text>
+<line x1="100.0" y1="380.0" x2="130.0" y2="380.0" stroke="#8c959f" stroke-width="6"/>
+<text x="140.0" y="384.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start">position known, colour not yet</text>
+</svg>

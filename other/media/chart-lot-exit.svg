@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 382" width="760" height="382">
+<rect x="0.0" y="0.0" width="760.0" height="382.0" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">Leaving the parking lot: how far the car has turned after each pulse</text>
+<text x="20.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">Gyroscope heading recorded by the car, round of 12 Nov 01:22. Seven pulses, 8.2 s from Start.</text>
+<line x1="70.0" y1="295.0" x2="720.0" y2="295.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="62.0" y="299.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="end">0°</text>
+<line x1="70.0" y1="243.2" x2="720.0" y2="243.2" stroke="#d8dee4" stroke-width="1"/>
+<text x="62.0" y="247.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="end">20°</text>
+<line x1="70.0" y1="191.5" x2="720.0" y2="191.5" stroke="#d8dee4" stroke-width="1"/>
+<text x="62.0" y="195.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="end">40°</text>
+<line x1="70.0" y1="139.7" x2="720.0" y2="139.7" stroke="#d8dee4" stroke-width="1"/>
+<text x="62.0" y="143.7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="end">60°</text>
+<line x1="70.0" y1="87.9" x2="720.0" y2="87.9" stroke="#d8dee4" stroke-width="1"/>
+<text x="62.0" y="91.9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="end">80°</text>
+<rect x="84.0" y="294.2" width="64.9" height="0.8" rx="4" fill="#6f42c1"/>
+<text x="116.4" y="287.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">0.3°</text>
+<text x="116.4" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 1</text>
+<text x="116.4" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">L +0.25 s</text>
+<rect x="176.9" y="258.5" width="64.9" height="36.5" rx="4" fill="#b9a2e8"/>
+<text x="209.3" y="251.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">14.1°</text>
+<text x="209.3" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 2</text>
+<text x="209.3" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">R −0.30 s</text>
+<rect x="269.7" y="232.4" width="64.9" height="62.6" rx="4" fill="#6f42c1"/>
+<text x="302.1" y="225.4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">24.2°</text>
+<text x="302.1" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 3</text>
+<text x="302.1" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">L +0.25 s</text>
+<rect x="362.6" y="194.8" width="64.9" height="100.2" rx="4" fill="#b9a2e8"/>
+<text x="395.0" y="187.8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">38.7°</text>
+<text x="395.0" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 4</text>
+<text x="395.0" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">R −0.30 s</text>
+<rect x="455.4" y="160.4" width="64.9" height="134.6" rx="4" fill="#6f42c1"/>
+<text x="487.9" y="153.4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">52.0°</text>
+<text x="487.9" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 5</text>
+<text x="487.9" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">L +0.25 s</text>
+<rect x="548.3" y="118.5" width="64.9" height="176.5" rx="4" fill="#b9a2e8"/>
+<text x="580.7" y="111.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">68.2°</text>
+<text x="580.7" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 6</text>
+<text x="580.7" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">R −0.30 s</text>
+<rect x="641.1" y="95.2" width="64.9" height="199.8" rx="4" fill="#b9a2e8"/>
+<text x="673.6" y="88.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">77.2°</text>
+<text x="673.6" y="315.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">pulse 7</text>
+<text x="673.6" y="333.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e" text-anchor="middle">straight −0.20 s</text>
+<rect x="70.0" y="352.0" width="14.0" height="14.0" rx="3" fill="#6f42c1"/>
+<text x="90.0" y="364.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start">forward</text>
+<rect x="170.0" y="352.0" width="14.0" height="14.0" rx="3" fill="#b9a2e8"/>
+<text x="190.0" y="364.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328" text-anchor="start">reverse</text>
+<text x="285.0" y="364.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">L = wheels away from the wall, R = toward it</text>
+</svg>

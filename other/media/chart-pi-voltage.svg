@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 226" width="760" height="226">
+<rect x="0.0" y="0.0" width="760.0" height="226.0" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">One battery: lowest 5 V input of the Raspberry Pi (volts)</text>
+<text x="20.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">Measured 8 Oct 2026. The Pi reports under-voltage below about 4.63 V. Bars start at 4.5 V.</text>
+<text x="200.0" y="87.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Idle</text>
+<rect x="210.0" y="70.0" width="400.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="210.0" y="70.0" width="363.6" height="24.0" rx="4" fill="#2da44e"/>
+<text x="581.6" y="87.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">5.00 V</text>
+<text x="200.0" y="123.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Motor pulses</text>
+<rect x="210.0" y="106.0" width="400.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="210.0" y="106.0" width="301.1" height="24.0" rx="4" fill="#2da44e"/>
+<text x="519.1" y="123.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">4.914 V</text>
+<text x="200.0" y="159.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Node stack starting</text>
+<rect x="210.0" y="142.0" width="400.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="210.0" y="142.0" width="243.6" height="24.0" rx="4" fill="#2da44e"/>
+<text x="461.6" y="159.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">4.835 V</text>
+<text x="200.0" y="195.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Under-voltage limit</text>
+<rect x="210.0" y="178.0" width="400.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="210.0" y="178.0" width="94.5" height="24.0" rx="4" fill="#d97706"/>
+<text x="312.5" y="195.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">4.63 V</text>
+</svg>

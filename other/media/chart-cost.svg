@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" width="760" height="345">
+<rect x="0.0" y="0.0" width="760.0" height="345.0" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">Cost of the car, quotes of 11 Nov 2026 (US$)</text>
+<text x="20.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">Before shipping and taxes. Includes four battery packs; one is in the car.</text>
+<path d="M 160.00 100.00 A 105 105 0 0 1 190.59 305.45" fill="none" stroke="#6f42c1" stroke-width="46"/>
+<path d="M 190.59 305.45 A 105 105 0 0 1 65.16 250.05" fill="none" stroke="#2da44e" stroke-width="46"/>
+<path d="M 65.16 250.05 A 105 105 0 0 1 55.83 191.83" fill="none" stroke="#d97706" stroke-width="46"/>
+<path d="M 55.83 191.83 A 105 105 0 0 1 74.78 143.67" fill="none" stroke="#0969da" stroke-width="46"/>
+<path d="M 74.78 143.67 A 105 105 0 0 1 113.09 111.06" fill="none" stroke="#b9a2e8" stroke-width="46"/>
+<path d="M 113.09 111.06 A 105 105 0 0 1 136.42 102.68" fill="none" stroke="#bf3989" stroke-width="46"/>
+<path d="M 136.42 102.68 A 105 105 0 0 1 160.00 100.00" fill="none" stroke="#8c959f" stroke-width="46"/>
+<text x="160.0" y="205.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" text-anchor="middle" font-weight="600">$442</text>
+<text x="160.0" y="225.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e" text-anchor="middle">quoted</text>
+<rect x="330.0" y="88.0" width="14.0" height="14.0" rx="3" fill="#6f42c1"/>
+<text x="354.0" y="100.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">Raspberry Pi 5, 8 GB</text>
+<text x="730.0" y="100.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$200.00  (45%)</text>
+<rect x="330.0" y="122.0" width="14.0" height="14.0" rx="3" fill="#2da44e"/>
+<text x="354.0" y="134.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">LD19 LiDAR</text>
+<text x="730.0" y="134.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$100.00  (23%)</text>
+<rect x="330.0" y="156.0" width="14.0" height="14.0" rx="3" fill="#d97706"/>
+<text x="354.0" y="168.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">RRC Lite controller</text>
+<text x="730.0" y="168.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$40.00  (9%)</text>
+<rect x="330.0" y="190.0" width="14.0" height="14.0" rx="3" fill="#0969da"/>
+<text x="354.0" y="202.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">Camera</text>
+<text x="730.0" y="202.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$35.00  (8%)</text>
+<rect x="330.0" y="224.0" width="14.0" height="14.0" rx="3" fill="#b9a2e8"/>
+<text x="354.0" y="236.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">4 battery packs</text>
+<text x="730.0" y="236.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$34.00  (8%)</text>
+<rect x="330.0" y="258.0" width="14.0" height="14.0" rx="3" fill="#bf3989"/>
+<text x="354.0" y="270.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">Motor and servo</text>
+<text x="730.0" y="270.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$16.63  (4%)</text>
+<rect x="330.0" y="292.0" width="14.0" height="14.0" rx="3" fill="#8c959f"/>
+<text x="354.0" y="304.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328" text-anchor="start">Sensor, button and wires</text>
+<text x="730.0" y="304.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" text-anchor="end">$15.92  (4%)</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 334" width="900" height="334">
+<rect x="0.0" y="0.0" width="900.0" height="334.0" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="600">Power budget of the 5 V rail (estimate for design, not a measurement)</text>
+<text x="20.0" y="51.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e" text-anchor="start">Amperes. High-side values for each part, added as if all peaked together.</text>
+<text x="190.0" y="87.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Raspberry Pi 5, full load</text>
+<rect x="200.0" y="70.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="70.0" width="193.6" height="24.0" rx="4" fill="#6f42c1"/>
+<text x="401.6" y="87.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">1.76 A  (third-party measurement, 8.8 W)</text>
+<text x="190.0" y="123.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">LD19 / STL-19P LiDAR</text>
+<rect x="200.0" y="106.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="106.0" width="31.9" height="24.0" rx="4" fill="#6f42c1"/>
+<text x="239.9" y="123.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">0.29 A  (seller documentation)</text>
+<text x="190.0" y="159.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Camera, running</text>
+<rect x="200.0" y="142.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="142.0" width="27.5" height="24.0" rx="4" fill="#6f42c1"/>
+<text x="235.5" y="159.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">0.25 A  (community measurements)</text>
+<text x="190.0" y="195.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">RRC Lite, USB side</text>
+<rect x="200.0" y="178.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="178.0" width="15.4" height="24.0" rx="4" fill="#6f42c1"/>
+<text x="223.4" y="195.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">0.14 A  (USB descriptor, read on our car)</text>
+<text x="190.0" y="231.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">VL53L0X, peak</text>
+<rect x="200.0" y="214.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="214.0" width="4.4" height="24.0" rx="4" fill="#6f42c1"/>
+<text x="212.4" y="231.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">0.04 A  (ST forum / seller)</text>
+<text x="190.0" y="267.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Total, without the servo</text>
+<rect x="200.0" y="250.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="250.0" width="272.8" height="24.0" rx="4" fill="#2da44e"/>
+<text x="480.8" y="267.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">2.48 A</text>
+<text x="190.0" y="303.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="end">Limit of the 5 V output</text>
+<rect x="200.0" y="286.0" width="550.0" height="24.0" rx="4" fill="#f3f4f6"/>
+<rect x="200.0" y="286.0" width="550.0" height="24.0" rx="4" fill="#d97706"/>
+<text x="758.0" y="303.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">5.00 A</text>
+</svg>
