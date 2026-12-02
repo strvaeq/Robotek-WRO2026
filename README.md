@@ -1662,53 +1662,8 @@ These rounds had no official judge. In our simulation lab, with the code in this
 
 ## Licence
 
-Our code is under the [MIT licence](LICENSE). The LiDAR driver (LDROBOT), the control board driver (based on Hiwonder's, used with their permission) and some 3D files come from other authors: see where each piece comes from below.
-
-<a id="credits"></a>
-
-<details>
-<summary><b>Where each piece comes from (credits)</b></summary>
-
-- **Car and simulation code**: Renzo Damian and the Renkay team (WRO 2026, Future Engineers).
-- **Meshes of the car** (`src/robotek_description/meshes/*.stl`): designed by the Renkay team, published with its permission.
-- **Mat texture** (`src/robotek_gazebo/models/robotek_game_mat/materials/textures/mat.png`): our own drawing,
-  generated with `tools/make_mat_texture.py`. It contains no WRO artwork or logos. The field measurements follow
-  the public rules of the challenge.
-- **Tools**: [ROS 2 Jazzy](https://docs.ros.org/en/jazzy/), [Gazebo Harmonic](https://gazebosim.org/),
-  [ros_gz](https://github.com/gazebosim/ros_gz), [RoboStack](https://robostack.github.io/) for macOS.
-- **LD19 LiDAR driver** (`src/ldlidar_stl_ros2/`): copy of
-  [LDROBOT's ldlidar_stl_ros2](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2) (commit `bf668a8`), MIT licence,
-  Copyright (c) 2020 SHENZHEN LDROBOT CO., LTD. Its `LICENSE` and the notices in each file are intact; only the two
-  build fixes of `src/robotek_hardware/patches/ldlidar_stl_ros2-build.patch` were applied
-  (see `src/ldlidar_stl_ros2/NOTICE-RENKAY.md`).
-- **RRC Lite board driver** (`src/rrc_lite_driver/`, `src/rrc_lite_msgs/`): based on
-  [Hiwonder MentorPi](https://github.com/Hiwonder/MentorPi) (commit `fb6d9969`). Included with Hiwonder's permission,
-  confirmed by the author of the repository. The original code declares no licence; the changes of the Renkay team
-  are under MIT. See the `NOTICE.md` of each folder.
-- **Camera of the real car**: the node `camera_publisher` of `src/robotek_hardware` is the team's (MIT).
-
-WRO® is a trademark of the World Robot Olympiad Association. This project is not affiliated with the WRO.
-
-#### Pictures from other authors
-
-Used only to show the parts and explain how they work. They belong to their authors and our licence does not cover them.
-
-* Part pictures of the bill of materials (Raspberry Pi 5, RRC Lite, LiDAR and adapter, battery, servo, motor, tyres, wires and cable) and the LiDAR drawing with its measures: collected by the team for its earlier documentation from shops and makers. We removed their background.
-* Camera: Camera Module 3 photo from the [Raspberry Pi documentation](https://github.com/raspberrypi/documentation) (CC BY-SA 4.0), cropped to the Wide model, background removed.
-* VL53L0X module: picture from [ESPBoards](https://www.espboards.dev/sensors/vl53l0xv2/), background removed.
-* Drawing of the two gears: from our earlier documentation.
-* The competition mat in our drawings is redrawn by us to look like the official one.
-
-**Check the permission for these pictures before making the repository public.**
-
-#### CAD files from other makers
-
-* [`models/steering_kit`](models/version-12/steering-kit/README.md): steering parts of the Hiwonder MentorPi A1 kit, exported from the STEP that Hiwonder's support sent. The design is Hiwonder's.
-* [`models/full_assembly`](models/version-12/full-assembly/README.md): our car's assembly, which includes Hiwonder's model of the RRC Lite and Raspberry Pi's model of the camera module.
-
-* The pictures in [`models/version-12`](models/README.md) were rendered by us from our STL files and from that assembly. Those of the whole car show the makers' models too.
-
-Both were downloaded from our coach's [parts list](https://www.renzodamian.com/learn/open-strategy/piezas-del-coche/). The licence of this repository does not cover the makers' designs. Permission to redistribute them has not been checked: **check it before making the repository public.**
-
-</details>
-
+The MIT License (MIT)
+Copyright © 2026 Renkay
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
