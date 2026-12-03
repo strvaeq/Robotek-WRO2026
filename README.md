@@ -31,7 +31,6 @@ We are Renkay, a team of three students participating at the 2026 World Robot Ol
    - [Future Engineers Category](#future-engineers)
    - [Challenges Overview](#challenges)
 2. [Repository Structure](#folders)
-   - [Versions and release notes](#releases)
 3. [Meet the Team!](#team)
 4. [Meet Sami](#sami)
    - [Sami from every side](#sami-sides)
@@ -158,18 +157,7 @@ We participate in the **Future Engineers category**, designed for students aged 
 | 🎬 [`videos`](videos/README.md) | Videos |
 | 📦 [`other`](other/README.md) | Extra documents and the proof of our results |
 
-<a id="releases"></a>
 
-### 🏷️ Versions and release notes
-
-The car's history, version by version, is in [our story](#evolution). In this repository, each commit message says what changed:
-
-| Stage | What it brought |
-| --- | --- |
-| Earlier commits (from August) | The documentation of our earlier work |
-| Version 12 | The software, 3D models, diagrams, photos, test evidence and guides of Sami today, added step by step |
-
-The folders at the top follow the structure that WRO asks for (`src`, `schemes`, `models`, `v-photos`, `t-photos`, `videos`, `other`), plus `tools` with the commands to run the car.
 
 <p align="right"><a href="#contents">⬆️ Back to contents</a></p>
 
