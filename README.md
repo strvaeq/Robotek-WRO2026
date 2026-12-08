@@ -645,7 +645,7 @@ We did not just glue it back. We changed the **material** to 3D-printed plastic 
 
 Today the car has four wheels: the back ones drive and the front ones steer.
 
-<p align="center"><img src="other/media/sami-size.png" width="85%" alt="Size of Sami over a photo from above: about 233 by 148 millimetres"></p>
+<p align="center"><img src="other/media/sami_size.png" width="85%" alt="Size of Sami over a photo from above: about 233 by 148 millimetres"></p>
 
 ---
 
